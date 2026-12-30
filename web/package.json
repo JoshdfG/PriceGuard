@@ -1,0 +1,1 @@
+{"name":"price-guard-web","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@stellar/stellar-sdk":"17.5.0","dev":"^0.1.5","next":"16.5.1","pnpm":"^12.31.0","react":"19.3.1","react-dom":"19.3.1","run":"^3.0.0"},"devDependencies":{"@types/node":"24.19.5","@types/react":"19.3.1","@types/react-dom":"19.3.0","typescript":"5.9.3"}}
