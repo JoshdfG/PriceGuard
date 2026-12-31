@@ -1,5 +1,7 @@
 # Price Guard
 
+**[Live demo](https://price-guard-nine.vercel.app/demo)** · **[Video](https://www.youtube.com/watch?v=xIgAXAe2a2s)**
+
 A Soroban contract that reads 2–5 SEP-40 price oracles and returns their median.
 It returns an error instead of a price when it cannot trust the data. Built for
 apps, such as lending, that must never act on a bad price.
